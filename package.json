@@ -1,0 +1,31 @@
+{
+    "name": "improved-skills-whatsapp-pro",
+    "version": "2.0.0",
+    "description": "Serveur WhatsApp Pro avec Baileys et Firestore pour Improved Skills Academy",
+    "main": "whatsapp-server.js",
+    "scripts": {
+        "start": "node whatsapp-server.js",
+        "dev": "nodemon whatsapp-server.js"
+    },
+    "keywords": [
+        "whatsapp",
+        "baileys",
+        "firebase",
+        "firestore"
+    ],
+    "author": "Improved Agency",
+    "license": "MIT",
+    "dependencies": {
+        "express": "4.18.2",
+        "cors": "2.8.5",
+        "dotenv": "16.3.1",
+        "@whiskeysockets/baileys": "6.5.0",
+        "qrcode": "1.5.3",
+        "pino": "8.16.2",
+        "socket.io": "4.6.1",
+        "firebase-admin": "12.0.0"
+    },
+    "devDependencies": {
+        "nodemon": "3.0.2"
+    }
+}
